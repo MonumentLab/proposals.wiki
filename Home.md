@@ -1,4 +1,4 @@
-## Monument Lab 2017 Proposals
+## ![](https://raw.githubusercontent.com/MonumentLab/proposals/master/assets/MonumentLab_Logo.svg) 2017 Proposals
 
 This Jekyll theme customizes the (excellent) [Wax project](https://github.com/minicomp/wax) and relies on the related gem [Wax_Tasks](https://github.com/minicomp/wax_tasks/). It disables IIIF image tiling and adds both a map view and a D3-based gallery overview.
 
