@@ -43,7 +43,7 @@ The following commands assume gems (installed via bundle) and node modules have 
 #### Deploy changes to the server
 
 - May be better ways for ongoing development but a workable solution is the following command:
-- `rsynv -rav _site/* --exclude=assets/monuments 54.91.189.219:/var/www/monumentlab/`
+- `rsync -rav _site/* --exclude=assets/monuments 54.91.189.219:/var/www/monumentlab/`
 
 #### Update which fields appear on item (single proposal) pages
 
