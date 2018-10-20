@@ -81,4 +81,6 @@ The current parent copy of the data is the `.csv` that appears in `_data`. It in
 
 Currently, in order to update the site with new data, you will need to rebuild the collection and index using Wax, regenerate the geojson for the Map view, and rebuild the Jekyll site. After this, you can sync with the server folder according to the instructions above.
 
-- *Rebuild collection and regenerate search index:* Please see instructions above.
+- **Rebuild collection and regenerate search index:** Please see instructions above.
+- **Regenerate the geojson for the Map view:** [this script](https://gist.github.com/b534b1451b6f666d274d9dac3aa39cef) will generate a new geojson file based on the parent csv. Please update file input/output parameters as indicated in the gist comments.
+- **Resync with server:** Please see instructions above.
