@@ -74,3 +74,11 @@ The following commands assume gems (installed via bundle) and node modules have 
 - Except inline JS for home gallery, which appears in `index.html`
 - `js/gallery.js` controls gallery view -- note this is written in ECMA6 but compiles down using babel in the `package.json` script `watch:js`
 - `js/ml-leaflet-map.js` controls map view
+
+#### Update the data and rebuild the site
+
+The current parent copy of the data is the `.csv` that appears in `_data`. It includes latitude and longitude coordinates, georeferenced general and specific neighborhood columns, and cleaned topic columns.
+
+Currently, in order to update the site with new data, you will need to rebuild the collection and index using Wax, regenerate the geojson for the Map view, and rebuild the Jekyll site. After this, you can sync with the server folder according to the instructions above.
+
+- *Rebuild collection and regenerate search index:* Please see instructions above.
