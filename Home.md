@@ -83,4 +83,5 @@ Currently, in order to update the site with new data, you will need to rebuild t
 
 - **Rebuild collection and regenerate search index:** Please see instructions above.
 - **Regenerate the geojson for the Map view:** [this script](https://gist.github.com/b534b1451b6f666d274d9dac3aa39cef) will generate a new geojson file based on the parent csv. Please update file input/output parameters as indicated in the gist comments.
+- **Rebuild Jekyll static files:** `bundle exec jekyll build`
 - **Resync with server:** Please see instructions above.
